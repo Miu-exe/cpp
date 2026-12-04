@@ -19,6 +19,9 @@ int dist(char a, char b) {
     if (dista <= 0) dista += 6;
     return dista;
 }
+//char order[] = "roygbv";
+//char ch;
+//(strchr(ch, order) - order) = numaru ala
 string celmailung(string original) {
     string final;
     int asch[128] = {};
@@ -28,29 +31,32 @@ string celmailung(string original) {
     }
     for (int i = 0; i < n; i++) {
         if (asch['r'] > 0) {
-            final[i] = 'r';
+            final += 'r';
             asch['r']--;
         }
         else if (asch['v'] > 0) {
-            final[i] = 'v';
+            final += 'v';
             asch['v']--;
         }
         else if (asch['b'] > 0) {
-            final[i] = 'b';
-            asch['i']--;
+            final += 'b';
+            asch['b']--;
         }
         else if (asch['g'] > 0) {
-            final[i] = 'g';
-            asch['i']--;
+            final += 'g';
+            asch['g']--;
         }
         else if (asch['y'] > 0) {
-            final[i] = 'y';
+            final += 'y';
             asch['y']--;
         }
         else if (asch['o'] > 0) {
-            final[i] = 'o';
+            final += 'o';
             asch['o']--;
-        } 
+        }
+        else {
+            break;
+        }
     }
     return final;
 }
