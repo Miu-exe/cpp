@@ -135,9 +135,5 @@ int main () {
         sum += value;
     }
     cout << "\n" << sum << endl;
-    
-    
-    
-    
     return 0;
 }
