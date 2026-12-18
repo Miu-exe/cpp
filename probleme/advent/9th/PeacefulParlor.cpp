@@ -241,6 +241,14 @@ int main() {
         cout << "Au ramas " << ramase << " casute '.'\n";
     }
  
-     int n = david.size();     unsigned long long score = 0;     for  (int i = 0; i < n; i++) {         for (int j = 0; j < n; j++) {             long scorepercell = 0;             long multiplier = (1 + i) + (1000 * j);             switch(david[i][j].ch) {                 case '|':                     scorepercell = 2;                     break;                 case '-':                     scorepercell = 3;                     break;                 case 'F':                     scorepercell = 5;                     break;                 case '7':                     scorepercell = 7;                     break;                 case 'L':                     scorepercell = 11;                     break;                 case 'J':                     scorepercell = 13;                     break;             }             scorepercell = scorepercell * multiplier;             score += scorepercell;         }     }     cout << score;
+     int n = david.size();
+    unsigned long long score = 0;
+    for  (int i = 0; i < n; i++) {
+        for (int j = 0; j < n; j++) {
+            long scorepercell = 0;
+            long multiplier = (1 + i) + (1000 * j);
+            switch(david[i][j].ch) {                
+                case '|':
+                scorepercell = 2;break;                 case '-':                     scorepercell = 3;                     break;                 case 'F':                     scorepercell = 5;                     break;                 case '7':                     scorepercell = 7;                     break;                 case 'L':                     scorepercell = 11;                     break;                 case 'J':                     scorepercell = 13;                     break;             }             scorepercell = scorepercell * multiplier;             score += scorepercell;         }     }     cout << score;
 }
  
